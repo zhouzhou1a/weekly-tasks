@@ -1,0 +1,15 @@
+{
+  "name": "本周任务",
+  "short_name": "本周任务",
+  "description": "任务倒计时清单，数据存在本机浏览器里",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f4f8",
+  "theme_color": "#2f6df6",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
